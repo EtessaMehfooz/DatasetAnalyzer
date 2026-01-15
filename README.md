@@ -1,21 +1,21 @@
 # AutoML Classification System
 
-## 🎯 Project Description
+##  Project Description
 Comprehensive AutoML web application for supervised classification tasks, built with Streamlit.  
 The app automates dataset upload, EDA, issue detection, preprocessing, model training (7 classifiers with hyperparameter tuning), model comparison, and report generation.
 
-## ✨ Features
+##  Features
 - **Automated EDA with issue detection** (missing values, outliers, correlations, distributions, class balance, constant/high-cardinality features).
 - **Interactive preprocessing with user approval** for missing values, outliers, duplicates, scaling, encoding, and train–test split.
 - **7 classification models with hyperparameter tuning** using GridSearchCV or RandomizedSearchCV.
 - **Comprehensive model comparison dashboard** with tables and visualizations (metrics, confusion matrices, ROC curves).
 - **Auto-generated detailed reports** (HTML and optional PDF via `pdfkit`).
 
-## 🚀 Live Demo
+##  Live Demo
 Add your Streamlit Cloud URL here after deployment, for example:  
 `https://your-streamlit-username-automl-app.streamlit.app`
 
-## 📦 Installation
+##  Installation
 
 1. **Clone or copy the project**
    - Place the `automl-project` folder where you want to work.
@@ -45,7 +45,7 @@ Add your Streamlit Cloud URL here after deployment, for example:
    > Note: PDF generation with `pdfkit` also requires the system binary `wkhtmltopdf`.  
    > If it is not installed, HTML report download will still work; PDF download may be disabled or empty.
 
-## 💻 Usage
+##  Usage
 
 1. **Run the Streamlit app**
 
@@ -85,7 +85,7 @@ Add your Streamlit Cloud URL here after deployment, for example:
      - Click **Generate Report** to build an HTML (and optionally PDF) summary of the entire pipeline.  
      - Download the HTML/PDF report for your records or submission.
 
-## 📊 Sample Results
+##  Sample Results
 
 - Use the included `sample_dataset.csv` (Iris-style dataset) to quickly test the pipeline.  
 - Try:
@@ -98,14 +98,14 @@ You can also take screenshots of:
 - Confusion matrices and ROC curves.
 - EDA tabs (missing values, distributions, categorical analysis).
 
-## 👥 Team Members
+##  Team Members
 - Student 1  
 - Student 2  
 - Student 3  
 
 Update the names above with your actual team members.
 
-## 📝 License
+##  License
 Academic project for CS-245 Machine Learning.  
 Use and modify freely for educational purposes.
 
